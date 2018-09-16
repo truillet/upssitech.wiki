@@ -2,9 +2,9 @@
 
 # Notes de Cours/TD/TP
 
-Vous trouverez ici les notes de cours des 
+Vous trouverez ici les notes de cours des :
 
-* [1AGCGEO](https://github.com/truillet/upssitech/wiki/1AGGEO)
+* [GCGEO 1ère année](https://github.com/truillet/upssitech/wiki/1AGGEO)
 
 * SRI 1ère année
 * SRI 3ème année
