@@ -4,7 +4,7 @@
 
 Vous trouverez ici les notes de cours des 
 
-* GCGEO 1ère année
+* [1AGCGEO](https://github.com/truillet/upssitech/wiki/1AGGEO)
 
 * SRI 1ère année
 * SRI 3ème année
