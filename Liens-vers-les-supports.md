@@ -7,5 +7,5 @@ Vous trouverez ici les notes de cours des :
 * [GCGEO 1ère année](https://github.com/truillet/upssitech/wiki/1AGGEO)
 
 * SRI 1ère année
-* SRI 3ème année
+* [SRI 3ème année](https://github.com/truillet/upssitech/wiki/3ASRI)
 
