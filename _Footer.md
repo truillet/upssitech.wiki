@@ -1,0 +1,1 @@
+<img src="https://github.com/truillet/upssitech/blob/master/logo_upssitech.png" width=150> 2018
