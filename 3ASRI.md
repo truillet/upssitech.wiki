@@ -4,10 +4,12 @@
 
 ## ivy
 * [support présentation ivy](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/C_ivy_2.2.pdf)
-* [TP ivy](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/ivy.3.1.pdf)
-* librairie ivy-java
+* **TP1** - [ivy](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/ivy.3.1.pdf)
+* [librairie ivy-java](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ivy-java-1.2.18.jar)
+
+_java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ pour lancer Probe
 
 # Interaction Homme-Machine
 ## Interaction vocale
-* TP1 - Interaction vocale
-* sra5, ppilot5
+* **TP1** - [Interaction vocale](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP1_interaction_vocale_1.8.pdf)
+* [sra5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/sra5.zip), [ppilot5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ppilot5.zip)
