@@ -8,6 +8,9 @@
 * [librairie ivy-java](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ivy-java-1.2.18.jar)
 
 _java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ pour lancer Probe
+
+## programmation sockets
+* [support présentation sockets](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/sockets-2018en.pdf)
 * **TP2** - [programmation sockets](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/sockets_2_1.pdf)
 
 # Interaction Homme-Machine
