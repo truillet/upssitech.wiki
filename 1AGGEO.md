@@ -1,5 +1,7 @@
 # Algorithmique / GNU Octave
 
+**Nota** : vous pouvez essayer **GNU Octave** [en ligne](https://octave-online.net/)
+
 ## supports de cours
 * [pptx présentation GNU Octave](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TD/gnu_octave_2018.pdf)
 * [notes de cours GNU Octave](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TD/octave_v1.7.pdf)
@@ -15,4 +17,4 @@
 * **TP 3** : [Affichage - Partie 2](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP3_Affichage_Part2.pdf)
 
 ### solutions des TP
-* **TP 2** :[Affichage - Partie 1](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp2.zip)
+* **TP 2** : [Affichage - Partie 1](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp2.zip)
