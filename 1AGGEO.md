@@ -5,12 +5,14 @@
 * [notes de cours GNU Octave](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TD/octave_v1.7.pdf)
 
 ## supports de TD
-* **TD 1** : Structures de contrôle, tableaux/vecteurs/matrices
-* **TD 2** : Fonctions
+* **TD 1** : [Structures de contrôle, tableaux/vecteurs/matrices](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TD/TD1_Structures_Tableaux_Vecteurs_Matrices.pdf)
+* **TD 2** : [Fonctions](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TD/TD2_Fonctions.pdf)
+* **TD 3** : [Algorithmes de tri](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TD/TD3_algorithmes_de_tri.pdf)
 
 ## supports de TP
-
 * **TP 1** : [Prise en main](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP1_Prise_en_main.pdf)
 * **TP 2** : [Affichage - Partie 1](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP2_Affichage_Part1.pdf)
+* **TP 3** : [Affichage - Partie 2](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP3_Affichage_Part2.pdf)
 
 ### solutions des TP
+* **TP 2** :[Affichage - Partie 1](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp2.zip)
