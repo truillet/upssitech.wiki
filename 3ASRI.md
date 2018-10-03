@@ -7,11 +7,14 @@
 * **TP1** - [ivy](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/ivy.3.1.pdf)
 * [librairie ivy-java](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ivy-java-1.2.18.jar)
 
-_java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ pour lancer Probe
-
 ### Quelques librairies ivy disponibles ###
 * [ivy-python](https://pypi.org/project/ivy-python) : Python
+  
+**un exemple de programme python** : [ivyfirst.py](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Code/ivyfirst.py)
 * [node-ivy](https://github.com/nilpotence/node-ivy) : javascript
+* ivy-java : java
+
+**Lancer Probe java** : _java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ pour lancer Probe
 
 ## programmation sockets
 * [support présentation sockets](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/sockets-2018en.pdf)
