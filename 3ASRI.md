@@ -40,4 +40,4 @@ _Exemple de code Processing permettant l'enregistrement de formes dessinées à 
 ## Fusion Multimodale
 * **TP3** - Moteur de Fusion
 
-[<img src="https://img.youtube.com/vi/RyBEUyEtxQo/0.jpg" width=200 alt="Put That There">](https://youtu.be/RyBEUyEtxQo)
+[<img src="https://img.youtube.com/vi/RyBEUyEtxQo/0.jpg" width=250 alt="Put That There">](https://youtu.be/RyBEUyEtxQo)
