@@ -36,3 +36,8 @@ _Exemple de code Processing permettant l'affichage de la reconnaissance vocale e
 * **TP2** - [Interaction gestuelle](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP2_InteractionGestuelle.pdf)
 
 _Exemple de code Processing permettant l'enregistrement de formes dessinées à l'écran_ : [code](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Enregistrement_Forme.zip)
+
+## Fusion Multimodale
+* **TP3** - Moteur de Fusion
+
+[<img src="https://img.youtube.com/vi/RyBEUyEtxQo/0.jpg" width=200 alt="Put That There">](https://youtu.be/RyBEUyEtxQo)
