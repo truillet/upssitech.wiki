@@ -37,6 +37,9 @@ _Exemple de code Processing permettant l'affichage de la reconnaissance vocale e
 
 _Exemple de code Processing permettant l'enregistrement de formes dessinées à l'écran_ : [code](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Enregistrement_Forme.zip)
 
+_Autres ressources_
+   * ICAR (implémentation de l'algorithme de Rubine) [code source](https://github.com/truillet/icar), [fichier jar](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Outils/icar.1.2.zip) et [documentation](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Outils/icar.pdf)
+
 ## Fusion Multimodale
 * **TP3** - Moteur de Fusion
 
