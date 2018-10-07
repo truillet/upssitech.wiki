@@ -1,28 +1,31 @@
 # Interaction Distribuée
-## Général
+## General
 * [Interaction Distribuée](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/ID_intro_2019.pdf)
 
 ## ivy
-* [support présentation ivy](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/C_ivy_2.2.pdf)
+* [ivy presentation](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/C_ivy_2.2.pdf)
 * **TP1** - [ivy](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/ivy.3.1.pdf)
-* [librairie ivy-java](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ivy-java-1.2.18.jar)
 
-### Quelques librairies ivy disponibles ###
-* [ivy-python](https://pypi.org/project/ivy-python) : Python
+### Some useful ivy libraries ###
+* [ivy-python](https://pypi.org/project/ivy-python): Python
   
-**un exemple de programme python** : [ivyfirst.py](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Code/ivyfirst.py)
-* [node-ivy](https://github.com/nilpotence/node-ivy) : javascript
-* ivy-java : java
+**an example program in python** : [ivyfirst.py](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Code/ivyfirst.py)
+* [node-ivy](https://github.com/nilpotence/node-ivy): javascript/nodeJS
+* [ivy-java](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ivy-java-1.2.18.jar): java
 
-**Lancer Probe java** : _java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ pour lancer Probe
+**To launch Probe java** : _java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ in order to launch "Probe"
 
-## programmation sockets
-* [support présentation sockets](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/sockets-2018en.pdf)
-* **TP2** - [programmation sockets](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/sockets_2_1.pdf)
+## socket programming
+* [socket programming slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/sockets-2018en.pdf)
+* **TP2** - [socket programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/sockets_2_1.pdf)
 
-## programmation RMI
-* [support présentation RMI](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/RMI-2018en.pdf)
-* **TP3** - [programmation RMI](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/RMI-2.0.pdf)
+## RMI (Remote Message Invocation)
+* [Java RMI slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/RMI-2018en.pdf)
+* **TP3** - [RMI programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/RMI-2.0.pdf)
+
+## CORBA: Common Object Request Broker Architecture
+## API RESTful and JSON (JavaScript Object Notation) 
+## MQTT: a lightweight publish/subscribe messaging transport
 
 
 # Interaction Homme-Machine
