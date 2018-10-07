@@ -10,11 +10,22 @@
 * **TD 1** : [Structures de contrôle, tableaux/vecteurs/matrices](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TD/TD1_Structures_Tableaux_Vecteurs_Matrices.pdf)
 * **TD 2** : [Fonctions](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TD/TD2_Fonctions.pdf)
 * **TD 3** : [Algorithmes de tri](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TD/TD3_algorithmes_de_tri.pdf)
+* **TD 4** : [Méthodes d'intégration](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TD/TD4_Integration.pdf)
 
 ## supports de TP
 * **TP 1** : [Prise en main](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP1_Prise_en_main.pdf)
 * **TP 2** : [Affichage - Partie 1](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP2_Affichage_Part1.pdf)
 * **TP 3** : [Affichage - Partie 2](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP3_Affichage_Part2.pdf)
+* **TP 4** : [Fonctions](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP4_Fonctions.pdf)
+* **TP 5** : Algorithmes de tri
+  * [Chaîne Youtube AlgoRythmics](https://www.youtube.com/user/AlgoRythmics)
+  * [Visualisation de tris](http://sorting.at/)
+* **TP 6** : Calculer la valeur de pi
+
+
 
 ### solutions des TP
 * **TP 2** : [Affichage - Partie 1](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp2.zip)
+* **TP 3** : Affichage - Partie 2
+
+### Projet 2018/2019
