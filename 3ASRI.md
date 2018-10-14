@@ -24,6 +24,9 @@
 * **TP3** - [RMI programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/RMI-2.0.pdf)
 
 ## CORBA: Common Object Request Broker Architecture
+* [CORBA slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/CORBA-2018en.pdf)
+* **TP4** - [CORBA programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/CORBA-3.2.pdf)
+
 ## API RESTful and JSON (JavaScript Object Notation) 
 ## MQTT: a lightweight publish/subscribe messaging transport
 
@@ -44,6 +47,6 @@ _Autres ressources_
    * ICAR (implémentation de l'algorithme de Rubine) [code source](https://github.com/truillet/icar), [fichier jar](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Outils/icar.1.2.zip) et [documentation](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Outils/icar.pdf)
 
 ## Fusion Multimodale
-* **TP3** - Moteur de Fusion
+* **TP3-5** - [Moteur de Fusion](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP3-5_Projet_Multimodal.pdf)
 
 [<img src="https://img.youtube.com/vi/RyBEUyEtxQo/0.jpg" width=250 alt="Put That There">](https://youtu.be/RyBEUyEtxQo)
