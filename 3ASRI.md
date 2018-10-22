@@ -1,6 +1,6 @@
 # Interaction Distribuée
 ## General
-* [Interaction Distribuée](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/ID_intro_2019.pdf)
+* [Distributed Interaction](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/ID_intro_2019.pdf)
 
 ## ivy
 * [ivy presentation](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/C_ivy_2.2.pdf)
@@ -28,6 +28,9 @@
 * **TP4** - [CORBA programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/CORBA-3.2.pdf)
 
 ## API RESTful and JSON (JavaScript Object Notation) 
+* [REST slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/REST.pdf)
+* **TP5** - [RESTful and JSON](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/JSON-1.3.pdf)
+
 ## MQTT: a lightweight publish/subscribe messaging transport
 
 
