@@ -20,12 +20,15 @@
 * **TP 5** : [Algorithmes de tri](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP5_Algorithmes_tri.pdf)
   * [Chaîne Youtube AlgoRythmics](https://www.youtube.com/user/AlgoRythmics)
   * [Visualisation de tris](http://sorting.at/)
-* **TP 6** : Calculer la valeur de pi
+* **TP 6** : [Calculer la valeur de pi](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP6_Pi.pdf)
 
 
 
 ### solutions des TP
 * **TP 2** : [Affichage - Partie 1](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp2.zip)
 * **TP 3** : [Affichage - Partie 2](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp3.zip)
+* **TP 4** : [Fonctions](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp4.zip)
+* **TP 5** : [Algorithmes de tri](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp5.zip)
+* **TP 6** : [Pi](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp6.zip)
 
 ### Projet 2018/2019
