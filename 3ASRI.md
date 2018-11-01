@@ -32,6 +32,7 @@
 * **TP5** - [RESTful and JSON](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/JSON-1.3.pdf)
 
 ## MQTT: a lightweight publish/subscribe messaging transport
+* **TP6** - [MQTT - protocol for IoT devices](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/MQTT-1.3.pdf)
 
 ## Projet Interaction Distribuée 
 
