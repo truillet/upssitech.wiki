@@ -1,10 +1,12 @@
 # Interaction Homme-Machine / Prototypage
 
 ## Introduction à l'interaction homme-machine
-* Support de cours
-* conception de systèmes interactifs
-* Bureau d'études
-
-## Processing.org
 * support de cours
-* Travaux pratiques
+* conception de systèmes interactifs
+* bureau d'études/projet 
+
+## [Processing.org](https://wwww.processing.org)
+* support de cours
+* travaux pratiques
+
+* [fiches non documentées de Processing.org](https://github.com/truillet/processing/wiki)
