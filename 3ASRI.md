@@ -57,3 +57,9 @@ _Autres ressources_
 * **TP3-5** - [Moteur de Fusion](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP3-5_Projet_Multimodal.pdf)
 
 [<img src="https://img.youtube.com/vi/RyBEUyEtxQo/0.jpg" width=250 alt="Put That There">](https://youtu.be/RyBEUyEtxQo)
+
+## Inspection ergonomique
+* **TP6-7** - Rapport d'inspection
+
+## Accessibilité
+* **TP8**
