@@ -65,4 +65,4 @@ _Autres ressources_
    * [Rapport ANSI NCTIS 354-2001 - Common Industry Format for Usability Test Reports](https://webstore.ansi.org/Standards/INCITS/ANSIINCITS3542001)
 
 ## Accessibilité
-* **TP8**
+* **TP8** - [Accessibilité Numérique](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP8_Accessibilit%C3%A9.pdf)
