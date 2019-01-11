@@ -58,6 +58,8 @@ _Autres ressources_
 
 [<img src="https://img.youtube.com/vi/RyBEUyEtxQo/0.jpg" width=250 alt="Put That There">](https://youtu.be/RyBEUyEtxQo)
 
+[R. Bolt, "Put-That-There": Voice and Gesture at the Graphics Interface, SIGGRAPH 1980](https://www.media.mit.edu/speech/papers/1980/bolt_SIGGRAPH80_put-that-there.pdf)
+
 ## Inspection ergonomique
 * **TP6-7** - [Rapport d'inspection](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP6-7_Crit%C3%A8res_Ergonomiques.pdf)
 
