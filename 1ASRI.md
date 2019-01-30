@@ -17,4 +17,4 @@
 * [fiches non documentées de Processing.org](https://github.com/truillet/processing/wiki)
 
 ## Annales examen
-*[Sujet 2017/2018](https://github.com/truillet/upssitech/blob/master/SRI/1A/Examen/Exam_1Asri__130218.pdf)
+* [Sujet 2017/2018](https://github.com/truillet/upssitech/blob/master/SRI/1A/Examen/Exam_1Asri__130218.pdf)
