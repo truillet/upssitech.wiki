@@ -4,7 +4,7 @@
 
 ## ivy
 * [ivy presentation](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/C_ivy_2.3.pdf) (2019)
-* **TP1** - [ivy](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/ivy.3.1.pdf)
+* **TP1** - [ivy](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/TP_ivy.3.2.pdf) (2019)
 
 ### Some useful ivy libraries ###
 * [ivy-python](https://pypi.org/project/ivy-python): Python
