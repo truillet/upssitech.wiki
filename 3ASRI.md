@@ -13,7 +13,7 @@
 * [node-ivy](https://github.com/nilpotence/node-ivy): javascript/nodeJS
 * [ivy-java](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ivy-java-1.2.18.jar): java
 
-**To launch Probe java** : _java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ in order to launch "Probe"
+**To launch Probe java** : _java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ in order to launch "Probe" (ou télécharger l'outil [ici](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Probe.zip)) 
 
 ## socket programming
 * [socket programming slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/sockets-2018en.pdf)
@@ -41,7 +41,7 @@
 # Interaction Homme-Machine
 ## Interaction vocale
 * **TP1** - [Interaction vocale](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP1_interaction_vocale.pdf)
-   * [sra5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/sra5.zip), [ppilot5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ppilot5.zip) (2019)
+   * [sra5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/sra5.zip), [ppilot5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ppilot5.zip, [Probe](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Probe.zip)) (2019)
 
 _Exemple de code Processing permettant l'affichage de la reconnaissance vocale et envoi vers la synthèse_ : [code](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/vocal_ivy.zip)
 
