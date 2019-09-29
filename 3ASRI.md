@@ -16,8 +16,8 @@
 **To launch Probe java** : _java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ in order to launch "Probe" (ou télécharger l'outil [ici](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Probe.zip)) 
 
 ## socket programming
-* [socket programming slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/sockets-2018en.pdf)
-* **TP2** - [socket programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/sockets_2_1.pdf)
+* [socket programming slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/sockets_2019.pdf) (2019)
+* **TP2** - [socket programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/sockets_2.2.pdf) (2019)
 
 ## RMI (Remote Message Invocation)
 * [Java RMI slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/RMI-2018en.pdf)
