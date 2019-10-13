@@ -17,10 +17,10 @@
 * **TP 2** : [Affichage - Partie 1](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP2_Affichage_Part1.pdf) (2019)
 * **TP 3** : [Affichage - Partie 2](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP3_Affichage_Part2.pdf) (2019)
 * **TP 4** : [Fonctions](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP4_Fonctions.pdf) (2019)
-* **TP 5/6** : [Algorithmes de tri](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP5_Algorithmes_tri.pdf)
+* **TP 5/6** : [Algorithmes de tri](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP5-6_Algorithmes_tri.pdf) (2019)
   * [Chaîne Youtube AlgoRythmics](https://www.youtube.com/user/AlgoRythmics)
   * [Visualisation de tris](http://sorting.at/)
-* **TP 7/8** : [Calculer la valeur de pi](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP6_Pi.pdf)
+* **TP 7/8** : [Calculer la valeur de pi](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/TP7-8_Pi.pdf) (2019)
 
 
 
@@ -29,8 +29,8 @@
 * **TP 2** : [Affichage - Partie 1](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp2.zip) (2019)
 * **TP 3** : [Affichage - Partie 2](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp3.zip) (2019)
 * **TP 4** : [Fonctions](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp4.zip)
-* **TP 5** : [Algorithmes de tri](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp5.zip)
-* **TP 6** : [Pi](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp6.zip)
+* **TP 5/6** : [Algorithmes de tri](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp5-6.zip)
+* **TP 7/8** : [Pi](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp7-8.zip)
 
 ### Projets
 * **2018-2019** : [A la dérive](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/Projet_2019_v1.0.pdf) - Le rendu sera à effectuer pour le 11 janvier 2019 23h55 UTC
