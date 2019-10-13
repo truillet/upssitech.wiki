@@ -20,8 +20,8 @@
 * **TP2** - [socket programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/sockets_2.2.pdf) (2019)
 
 ## RMI (Remote Message Invocation)
-* [Java RMI slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/RMI-2018en.pdf)
-* **TP3** - [RMI programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/RMI-2.0.pdf)
+* [Java RMI slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/RMI-2019.pdf) (2019)
+* **TP3** - [RMI programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/RMI-2_1.pdf) (2019)
 
 ## CORBA: Common Object Request Broker Architecture
 * [CORBA slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/CORBA-2018en.pdf)
