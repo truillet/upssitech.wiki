@@ -40,13 +40,13 @@
 
 # Interaction Homme-Machine
 ## Interaction vocale
-* **TP1** - [Interaction vocale](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP1_interaction_vocale.pdf)
-   * [sra5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/sra5.zip), [ppilot5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ppilot5.zip, [Probe](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Probe.zip)) (2019)
+* **TP1** - [Interaction vocale](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP1_interaction_vocale.pdf) (2019)
+   * [sra5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/sra5.zip), [ppilot5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ppilot5.zip, [Probe](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Probe.zip))
 
 _Exemple de code Processing permettant l'affichage de la reconnaissance vocale et envoi vers la synthèse_ : [code](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/vocal_ivy.zip)
 
 ## Interaction gestuelle
-* **TP2** - [Interaction gestuelle](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP2_InteractionGestuelle.pdf)
+* **TP2** - [Interaction gestuelle](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP2_InteractionGestuelle.pdf) (2019)
 
 _Exemple de code Processing permettant l'enregistrement de formes dessinées à l'écran_ : [code](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Enregistrement_Forme.zip)
 
@@ -54,7 +54,7 @@ _Autres ressources_
    * ICAR (implémentation de l'algorithme de Rubine) [code source](https://github.com/truillet/icar), [fichier jar](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Outils/icar.1.2.zip) et [documentation](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Outils/icar.pdf)
 
 ## Fusion Multimodale
-* **TP3-5** - [Moteur de Fusion](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP3-5_Projet_Multimodal.pdf)
+* **TP3-5** - [Moteur de Fusion](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP3-5_Projet_Multimodal.pdf) (2019)
 
 [<img src="https://img.youtube.com/vi/RyBEUyEtxQo/0.jpg" width=250 alt="Put That There">](https://youtu.be/RyBEUyEtxQo)
 
