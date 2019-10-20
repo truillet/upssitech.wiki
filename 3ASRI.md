@@ -24,8 +24,8 @@
 * **TP3** - [RMI programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/RMI-2_1.pdf) (2019)
 
 ## CORBA: Common Object Request Broker Architecture
-* [CORBA slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/CORBA-2018en.pdf)
-* **TP4** - [CORBA programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/CORBA-3.2.pdf)
+* [CORBA slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/CORBA-2019.pdf)
+* **TP4** - [CORBA programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/CORBA-3.3.pdf)
 
 ## API RESTful and JSON (JavaScript Object Notation) 
 * [REST slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/REST.pdf)
