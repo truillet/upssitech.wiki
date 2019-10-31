@@ -24,19 +24,19 @@
 * **TP3** - [RMI programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/RMI-2_1.pdf) (2019)
 
 ## CORBA: Common Object Request Broker Architecture
-* [CORBA slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/CORBA-2019.pdf)
-* **TP4** - [CORBA programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/CORBA-3.3.pdf)
+* [CORBA slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/CORBA-2019.pdf) (2019)
+* **TP4** - [CORBA programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/CORBA-3.3.pdf) (2019)
 
 ## API RESTful and JSON (JavaScript Object Notation) 
-* [REST slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/REST.pdf)
+* [REST slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/REST.pdf) (2019)
 * **TP5** - [RESTful and JSON](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/JSON-1.4.pdf)
 
 ## MQTT: a lightweight publish/subscribe messaging transport
-* **TP6** - [MQTT - protocol for IoT devices](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/MQTT-1.3.pdf)
+* **TP6** - [MQTT - protocol for IoT devices](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/MQTT-1.4.pdf) (2019)
 
 ## Projet Interaction Distribuée 
 * **Projet 2019** - [MySQL - My Smart Quiet Locality](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2019_v1.0.pdf)
-
+* **Projet 2020** - [TISSU- TIny Smart Sensors Unified](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2020_v1.0.pdf)
 
 # Interaction Homme-Machine
 ## Interaction vocale
