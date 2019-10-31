@@ -60,6 +60,8 @@ _Autres ressources_
 
 [R. Bolt, "Put-That-There": Voice and Gesture at the Graphics Interface, SIGGRAPH 1980](https://www.media.mit.edu/speech/papers/1980/bolt_SIGGRAPH80_put-that-there.pdf)
 
+_Exemple de code Processing permettant la gestion de formes simples (cercles, rectangles, triangles_ : [code](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Palette.zip)
+
 ## Inspection ergonomique
 * **TP6-7** - [Rapport d'inspection](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP6-7_Crit%C3%A8res_Ergonomiques.pdf)
 
