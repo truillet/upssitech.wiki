@@ -35,3 +35,7 @@
 ### Projets
 * **2018-2019** : [A la dérive](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/Projet_2019_v1.0.pdf) - Le rendu sera à effectuer pour le 11 janvier 2019 23h55 UTC
 * **2019-2020** : [Tri (très) sélectif](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/Projet-2020_v1.0_GCGEO.pdf) - Le rendu sera à effectuer pour le 12 janvier 2020 23h55 UTC
+
+### Contrôles Continus
+* **2018-2019** : le sujet [1](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/CC/TP8%20-%20Controle%20Continu_2018_GCGE0_Gr1.pdf) et le [2](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/CC/TP8%20-%20Controle%20Continu_2018_GCGE0_Gr2.pdf)
+* **2019-2020** : le sujet [1](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/CC/TP8%20-%20Controle%20Continu_2019-Gr1_GCGEO.pdf) et le [2](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/CC/TP8%20-%20Controle%20Continu_2019-Gr2_GCGEO.pdf)
