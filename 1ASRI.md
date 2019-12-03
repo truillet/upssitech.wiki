@@ -1,8 +1,8 @@
 # Interaction Homme-Machine / Prototypage
 
 ## Introduction à l'interaction homme-machine
-* [support de cours]()
-* [conception de systèmes interactifs](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/BE_csi_v1.81.pdf)
+* [support de cours](https://github.com/truillet/upssitech/blob/master/SRI/1A/Cours/survol_ihm_3_6.pdf) (2019)
+* [conception de systèmes interactifs](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/BE_csi_v1.81.pdf) (2019)
 * [bureau d'études/projet ]()
 
 ### Quelques liens "à lire"
@@ -19,4 +19,4 @@
 
 ## Annales examen
 * [Sujet 2017/2018](https://github.com/truillet/upssitech/blob/master/SRI/1A/Examen/Exam_1Asri__130218.pdf)
-* [Sujet 2018/2019]()
+* [Sujet 2018/2019](https://github.com/truillet/upssitech/blob/master/SRI/1A/Examen/Exam_1Asri__060219.pdf)
