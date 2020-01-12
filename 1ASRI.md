@@ -4,7 +4,7 @@
 * [support de cours](https://github.com/truillet/upssitech/blob/master/SRI/1A/Cours/survol_ihm_3_6.pdf) (2019)
 * **TD1** - [Lois Psycho-Physiques](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/TD1_IHM.pdf) (2019)
 * **TD2** - [Conception de systèmes interactifs](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/BE_csi_v1.9.pdf) (2019)
-* **Projet** - [bureau d'études](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/sujet_BE_2020.pdf)
+* **Projet** - [bureau d'études](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/sujet_BE_2020.pdf) (2019)
 
 ### Quelques liens "à lire"
 * [50 ans d'interaction homme-machine](https://interstices.info/50-ans-dinteraction-homme-machine-retours-vers-le-futur/)
@@ -14,7 +14,7 @@
 ## [Processing.org](https://wwww.processing.org)
 * [support de cours](https://github.com/truillet/upssitech/blob/master/SRI/1A/Cours/C_processing.org_2.3.pdf) (2019)
 * **TP1** - [Initiation à Processing.org](https://github.com/truillet/upssitech/blob/master/SRI/1A/TP/TP1_processing.pdf) (2019)
-* **TP2** - [Processing.org avancé]()
+* **TP2** - [Processing.org avancé](https://github.com/truillet/upssitech/blob/master/SRI/1A/TP/TP2_processing.pdf) (2019)
 
 * [fiches non documentées de Processing.org](https://github.com/truillet/processing/wiki)
 
