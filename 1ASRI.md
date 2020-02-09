@@ -2,4 +2,4 @@
 
 # Enseignement de 1ère année SRI
 * [Interaction Homme-Machine](https://github.com/truillet/upssitech/wiki/Interaction_Homme_Machine_1A)
-* [English/HMI - Overlapping perpspectives]()
+* [HMI project- Overlapping perspectives](https://github.com/truillet/upssitech/wiki/HMI_Project)
