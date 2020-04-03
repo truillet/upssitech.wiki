@@ -13,7 +13,7 @@
 * [node-ivy](https://github.com/nilpotence/node-ivy): javascript/nodeJS
 * [ivy-java](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ivy-java-1.2.18.jar): java
 
-**To launch Probe java** : _java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ in order to launch "Probe" (ou télécharger l'outil [ici](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Probe.zip)) 
+**To launch Probe java** : _java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ in order to launch "Probe" (or download this batch file [here](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Probe.zip) for windows) 
 
 ## socket programming
 * [socket programming slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/sockets_2019.pdf) (2019)
