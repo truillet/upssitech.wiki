@@ -11,4 +11,4 @@
 
 ## articles, documents
 
-* (Empathy Machine (Scientific American))[https://www.scientificamerican.com/article/empathy-machine-humans-communicate-better-after-robots-show-their-vulnerable-side/]
+* [Empathy Machine (Scientific American)](https://www.scientificamerican.com/article/empathy-machine-humans-communicate-better-after-robots-show-their-vulnerable-side/)
