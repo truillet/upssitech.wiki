@@ -17,6 +17,7 @@
 * **TP2** - [Processing.org avancé](https://github.com/truillet/upssitech/blob/master/SRI/1A/TP/TP2_processing.pdf) (2019)
 
 * [fiches non documentées de Processing.org](https://github.com/truillet/processing/wiki)
+* [Tas de Code](https://github.com/truillet/tas_de_code) : des petits exemples de code en Processing sur des sujets variés 
 
 ## Annales examen
 * [Sujet 2017/2018](https://github.com/truillet/upssitech/blob/master/SRI/1A/Examen/Exam_1Asri__130218.pdf)
