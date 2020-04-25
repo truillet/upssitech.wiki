@@ -19,6 +19,11 @@
 * [fiches non documentées de Processing.org](https://github.com/truillet/processing/wiki)
 * [Tas de Code](https://github.com/truillet/tas_de_code) : des petits exemples de code en Processing sur des sujets variés 
 
+### Liens utiles
+* [Processing in Java](https://happycoding.io/tutorials/java/processing-in-java) : configurer Eclipe pour Processing
+* [FlatIcons](https://flaticons.net) : des icônes libres de droit 
+* [Adobe Color](https://color.adobe.com/fr/create) : Roue chromatique
+
 ## Annales examen
 * [Sujet 2017/2018](https://github.com/truillet/upssitech/blob/master/SRI/1A/Examen/Exam_1Asri__130218.pdf)
 * [Sujet 2018/2019](https://github.com/truillet/upssitech/blob/master/SRI/1A/Examen/Exam_1Asri__060219.pdf)
