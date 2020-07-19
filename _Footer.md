@@ -1,1 +1,1 @@
-<img src="https://github.com/truillet/upssitech/blob/master/logo_upssitech.png" width=100> -- septembre 2018 - avril 2020
+<img src="https://github.com/truillet/upssitech/blob/master/logo_upssitech.png" width=100> -- septembre 2018 - juillet 2020
