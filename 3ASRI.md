@@ -3,7 +3,7 @@
 # Enseignement de 3ème année SRI
 * [Interaction Distribuée](https://github.com/truillet/upssitech/wiki/Interaction-Distribu%C3%A9e) (UE Conception et et Mise en Oeuvre des Systèmes Robotiques)
 * [Interaction Homme-Machine Multimodale](https://github.com/truillet/upssitech/wiki/Interaction_Homme_Machine_3A) (UE Systèmes Interactifs)
-* [Facteurs Humains et Accessibilité](UE Mineure Interaction Avancée)
+* [Facteurs Humains et Accessibilité](https://github.com/truillet/upssitech/wiki/) (UE Mineure Interaction Avancée)
 
 
 
