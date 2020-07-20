@@ -1,4 +1,4 @@
-# Interaction Homme-Machine
+# Interaction Homme-Machine Multimodale
 ## Interaction vocale
 * **TP1** - [Interaction vocale](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP1_interaction_vocale.pdf) (2019)
    * [sra5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/sra5.zip), [ppilot5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ppilot5.zip), [Probe](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Probe.zip)
