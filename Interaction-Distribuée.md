@@ -3,7 +3,7 @@
 * [Distributed Interaction](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/ID_intro_2021.pdf) (2020)
 
 ## ivy
-* [ivy presentation](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/C_ivy_2.3.pdf) (2019)
+* [ivy presentation](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/C_ivy_2.4.pdf) (2020)
 * **TP1** - [ivy](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/TP_ivy.3.2.pdf) (2019)
 
 ### Some useful ivy libraries ###
