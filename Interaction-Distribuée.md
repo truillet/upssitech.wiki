@@ -8,13 +8,6 @@
 
 ### Some useful ivy libraries ###
 See [this wiki page concerning specifically the **ivy middleware**](https://github.com/truillet/ivy/blob/master/README.md)
-* [ivy-python](https://pypi.org/project/ivy-python): Python
-  
-**an example program in python** : [ivyfirst.py](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Code/ivyfirst.py)
-* [node-ivy](https://github.com/nilpotence/node-ivy): javascript/nodeJS
-* [ivy-java](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ivy-java-1.2.18.jar): java
-
-**To launch Probe java** : _java -cp .;ivy-java-1.2.18.jar fr.dgac.ivy.tools.Probe "^(.*)" -b 127.255.255.255:2010_ in order to launch "Probe" (or download this batch file [here](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Probe.zip) for windows) 
 
 ## socket programming
 * [socket programming slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/sockets_2019.pdf) (2019)
