@@ -7,6 +7,7 @@
 * **TP1** - [ivy](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/TP_ivy.3.2.pdf) (2019)
 
 ### Some useful ivy libraries ###
+See [this wiki page concerning specifically the **ivy middleware**](https://github.com/truillet/ivy/blob/master/README.md)
 * [ivy-python](https://pypi.org/project/ivy-python): Python
   
 **an example program in python** : [ivyfirst.py](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Code/ivyfirst.py)
