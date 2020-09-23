@@ -20,5 +20,8 @@ _Autres ressources_
 
 [R. Bolt, "Put-That-There": Voice and Gesture at the Graphics Interface, SIGGRAPH 1980](https://www.media.mit.edu/speech/papers/1980/bolt_SIGGRAPH80_put-that-there.pdf)
 
-_Exemple de code Processing permettant la gestion de formes simples (cercles, rectangles, triangles_ : [code](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Palette.zip)
+[Sh. Oviatt, Ten Myths on Multimodal Interaction, Communication of the ACM, volume 42, Issue 11, November 1999](https://dl.acm.org/doi/10.1145/319382.319398)
+
+
+_Exemple de code Processing permettant la gestion de formes simples (cercles, rectangles, triangles_ : **[code](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Palette.zip)**
 
