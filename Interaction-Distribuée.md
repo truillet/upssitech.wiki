@@ -9,9 +9,9 @@
 ### Some useful ivy libraries ###
 See [this wiki page concerning specifically the **ivy middleware**](https://github.com/truillet/ivy/blob/master/README.md)
 
-## socket programming
-* [socket programming slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/sockets_2019.pdf) (2019)
-* **TP2** - [socket programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/sockets_2.2.pdf) (2019)
+## Java socket programming
+* [socket programming slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/sockets_2020.pdf) (2020)
+* **TP2** - [socket programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/sockets_2.3.pdf) (2020)
 
 ## RMI (Remote Message Invocation)
 * [Java RMI slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/RMI_2019.pdf) (2019)
@@ -28,6 +28,7 @@ See [this wiki page concerning specifically the **ivy middleware**](https://gith
 ## MQTT: a lightweight publish/subscribe messaging transport
 * **TP6** - [MQTT - protocol for IoT devices](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/MQTT-1.4.pdf) (2019)
 
-## Projet Interaction Distribuée 
-* **Projet 2019** - [MySQL - My Smart Quiet Locality](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2019_v1.0.pdf)
-* **Projet 2020** - [TISSU- TIny Smart Sensors Unified](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2020_v1.0.pdf)
+## Projects
+* **Project -2019-** - [MySQL - My Smart Quiet Locality](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2019_v1.0.pdf)
+* **Project -2020-** - [TISSU- TIny Smart Sensors Unified](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2020_v1.0.pdf)
+* **Project -2021-** : 
