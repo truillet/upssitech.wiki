@@ -14,8 +14,8 @@ See [this wiki page concerning specifically the **ivy middleware**](https://gith
 * **TP2** - [socket programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/sockets_2.3.pdf) (2020)
 
 ## RMI (Remote Message Invocation)
-* [Java RMI slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/RMI_2019.pdf) (2019)
-* **TP3** - [RMI programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/RMI-2_1.pdf) (2019)
+* [Java RMI slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/RMI_2020.pdf) (2020)
+* **TP3** - [RMI programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/RMI-2_2.pdf) (2020)
 
 ## CORBA: Common Object Request Broker Architecture
 * [CORBA slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/CORBA-2019.pdf) (2019)
