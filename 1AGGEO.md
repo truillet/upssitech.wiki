@@ -43,7 +43,18 @@
 ### Petit plus 
 Utiliser des "packages" sous GNU Octave peut permettre d'enrichir les fonctionnalités du langage. La liste des principaux packages est disponible --> [ici](https://gnu-octave.github.io/pkg-index/) <--
 
-Pour connaitre les packages déjà installés, taper 👍  
+Pour connaitre les packages déjà installés, taper :  
 ```
 pkg list
+```
+
+Installer/désinstaller les packages se fait par les commandes suivantes :
+```
+pkg install 'url vers package-<version>.tar.gz'
+
+pkg uninstall package
+```
+Enfin, pour mettre à jour les packages déjà installés :
+```
+pkg update
 ```
