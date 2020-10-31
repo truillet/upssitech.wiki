@@ -30,5 +30,5 @@ See [this wiki page concerning specifically the **ivy middleware**](https://gith
 
 ## Projects
 * **Project -2019-** - [MySQL - My Smart Quiet Locality](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2019_v1.0.pdf)
-* **Project -2020-** - [TISSU- TIny Smart Sensors Unified](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2020_v1.0.pdf)
-* **Project -2021-** : 
+* **Project -2020-** - [TISSU - TIny Smart Sensors Unified](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2020_v1.0.pdf)
+* **Project -2021-** : [SEW - Sensors EveryWhere]()
