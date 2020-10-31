@@ -22,13 +22,13 @@ See [this wiki page concerning specifically the **ivy middleware**](https://gith
 * **TP4** - [CORBA programming](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/CORBA-3.4.pdf) (2020)
 
 ## API RESTful and JSON (JavaScript Object Notation) 
-* [REST slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/REST.pdf) (2019)
-* **TP5** - [RESTful and JSON](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/JSON-1.4.pdf) (2019)
+* [REST slides](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/Cours/REST.pdf) (2020)
+* **TP5** - [RESTful and JSON](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/JSON-1.5.pdf) (2020)
 
 ## MQTT: a lightweight publish/subscribe messaging transport
 * **TP6** - [MQTT - protocol for IoT devices](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/MQTT-1.4.pdf) (2019)
 
 ## Projects
-* **Project -2019-** - [MySQL - My Smart Quiet Locality](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2019_v1.0.pdf)
-* **Project -2020-** - [TISSU - TIny Smart Sensors Unified](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2020_v1.0.pdf)
+* **Project -2019-** : [MySQL - My Smart Quiet Locality](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2019_v1.0.pdf)
+* **Project -2020-** : [TISSU - TIny Smart Sensors Unified](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2020_v1.0.pdf)
 * **Project -2021-** : [SEW - Sensors EveryWhere](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2021_v1.0.pdf)
