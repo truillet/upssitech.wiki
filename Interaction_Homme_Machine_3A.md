@@ -27,3 +27,8 @@ _Exemple de code Processing permettant la gestion de formes géométriques_ : **
 
 _Exemple de code Processing permettant la gestion de formes simples (cercles, rectangles, triangles_ : **[code](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/Palette.zip)**
 
+## Interaction Multimodale & Handicap
+* **TP6** - [Interaction  Handicap](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP6_Interaction_et_Handicap.pdf) (2020)
+
+
+
