@@ -31,7 +31,7 @@
 * **TP 4** : [Fonctions](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp4.zip) (2019)
 * **TP 5/6** : [Algorithmes de tri](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/solutions/tp5_6.zip) (2020)
 
-### Projets
+## Projets
 * **2018-2019** : [A la dérive](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/Projet_2019_v1.0.pdf) - Le rendu sera à effectuer pour le 11 janvier 2019 23h55 UTC
 * **2019-2020** : [Tri (très) sélectif](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/Projet-2020_v1.0_GCGEO.pdf) - Le rendu sera à effectuer pour le 12 janvier 2020 23h55 UTC
 * **2020-2021** : [A la recherche du "Zéro"](https://github.com/truillet/upssitech/blob/master/GCGEO/1A/TP/Projet-2021_v1.0.pdf) - - Le rendu sera à effectuer pour le 10 janvier 2021 23h55 UTC
