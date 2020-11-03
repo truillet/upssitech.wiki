@@ -30,5 +30,6 @@ _Exemple de code Processing permettant la gestion de formes simples (cercles, re
 ## Interaction Multimodale & Handicap
 * **TP6** - [Interaction &amp; Handicap](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/TP6_Interaction_et_Handicap.pdf) (2020)
 
+_Exemple de code p5js permettant l'usage de la reconnaissance vocale_ : **[p5.js](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Outils/p5js.zip)**
 
 
