@@ -32,4 +32,4 @@ _Exemple de code Processing permettant la gestion de formes simples (cercles, re
 
 _Exemple de code p5js permettant l'usage de la reconnaissance vocale_ : **[p5.js](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Outils/p5js.zip)**
 
-
+[Accessibility Cheatsheet](https://moritzgiessmann.de/accessibility-cheatsheet/)
