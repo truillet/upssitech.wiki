@@ -26,7 +26,7 @@ See [this wiki page concerning specifically the **ivy middleware**](https://gith
 * **TP5** - [RESTful and JSON](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/JSON-1.5.pdf) (2020)
 
 ## MQTT: a lightweight publish/subscribe messaging transport
-* **TP6** - [MQTT - protocol for IoT devices](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/MQTT-1.4.pdf) (2019)
+* **TP6** - [MQTT - protocol for IoT devices](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/MQTT-1.5.pdf) (2020)
 
 ## Projects
 * **Project -2019-** : [MySQL - My Smart Quiet Locality](https://github.com/truillet/upssitech/blob/master/SRI/3A/ID/TP/Projet-2019_v1.0.pdf)
