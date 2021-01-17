@@ -4,7 +4,7 @@
 * [support de cours](https://github.com/truillet/upssitech/blob/master/SRI/1A/Cours/survol_ihm_3_7.pdf) (2020)
 * **TD1** - [Lois Psycho-Physiques](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/TD1_IHM.pdf) (2020)
 * **TD2** - [Conception de systèmes interactifs](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/BE_csi_v1.9.pdf) (2019)
-* **Projet** - [bureau d'études](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/sujet_BE_2020.pdf) (2019)
+* **Projet** - [bureau d'études](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/BE_prototypage_2021.pdf) (2021)
 
 ### Quelques liens "à lire"
 * [50 ans d'interaction homme-machine](https://interstices.info/50-ans-dinteraction-homme-machine-retours-vers-le-futur/)
