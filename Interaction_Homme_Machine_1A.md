@@ -23,6 +23,7 @@
 * [Processing in Java](https://happycoding.io/tutorials/java/processing-in-java) : configurer Eclipse pour Processing
 * [FlatIcons](https://flaticons.net) : des icônes libres de droit 
 * [Adobe Color](https://color.adobe.com/fr/create) : Roue chromatique
+* [Créer des palettes de couleur](https://codepen.io/jasesmith/full/rZmKQG)
 
 ## Annales examen
 * [Sujet 2017/2018](https://github.com/truillet/upssitech/blob/master/SRI/1A/Examen/Exam_1Asri__130218.pdf)
